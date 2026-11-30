@@ -1,0 +1,286 @@
+{
+  "metadata": {
+    "analysis_date": "2026-11-30",
+    "github_source": "/home/runner/work/industry-intel-generator/industry-intel-generator/data/raw/github_2026-11-30.json",
+    "hackernews_source": "/home/runner/work/industry-intel-generator/industry-intel-generator/data/raw/hackernews_2026-11-30.json",
+    "total_repos_analyzed": 100,
+    "total_stories_analyzed": 50
+  },
+  "languages": [
+    {
+      "language": "Python",
+      "count": 25,
+      "percentage": 25.0,
+      "total_stars": 21790
+    },
+    {
+      "language": "Rust",
+      "count": 16,
+      "percentage": 16.0,
+      "total_stars": 25865
+    },
+    {
+      "language": "C++",
+      "count": 16,
+      "percentage": 16.0,
+      "total_stars": 13325
+    },
+    {
+      "language": "C#",
+      "count": 14,
+      "percentage": 14.0,
+      "total_stars": 11824
+    },
+    {
+      "language": "TypeScript",
+      "count": 10,
+      "percentage": 10.0,
+      "total_stars": 9303
+    },
+    {
+      "language": "C",
+      "count": 4,
+      "percentage": 4.0,
+      "total_stars": 2591
+    },
+    {
+      "language": "Lua",
+      "count": 4,
+      "percentage": 4.0,
+      "total_stars": 2279
+    },
+    {
+      "language": "JavaScript",
+      "count": 4,
+      "percentage": 4.0,
+      "total_stars": 2248
+    },
+    {
+      "language": "Swift",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 3959
+    },
+    {
+      "language": "Haskell",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 1829
+    },
+    {
+      "language": "Lean",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 1224
+    },
+    {
+      "language": "Go",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 981
+    },
+    {
+      "language": "GLSL",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 895
+    },
+    {
+      "language": "Standard ML",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 593
+    },
+    {
+      "language": "HTML",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 558
+    }
+  ],
+  "top_repositories": [
+    {
+      "name": "trustno1-coder/VIctory-NVIDIA",
+      "description": "VIctory (Xbox Series compatibility layer) tuned for NVIDIA RTX cards: Series X at 2560x1440 with DLSS, about 26-30 fps o",
+      "language": "Rust",
+      "stars": 10603,
+      "forks": 3159,
+      "engagement_ratio": 0.298,
+      "category": "Other",
+      "url": "https://github.com/trustno1-coder/VIctory-NVIDIA"
+    },
+    {
+      "name": "alesha-pro/llm.asm",
+      "description": "Qwen3-0.6B inference (12 KB), bare-metal bootable OS (22 KB), and from-scratch Mini-GPT trainer with live Braille TUI (3",
+      "language": "Python",
+      "stars": 4074,
+      "forks": 620,
+      "engagement_ratio": 0.152,
+      "category": "AI/ML",
+      "url": "https://github.com/alesha-pro/llm.asm"
+    },
+    {
+      "name": "nexu-io/opengame",
+      "description": "The Super Game Agent — ship your first $100K game with AI. Unity & Unreal for 20+ coding agents (Claude Code, Codex, Dee",
+      "language": "TypeScript",
+      "stars": 4054,
+      "forks": 619,
+      "engagement_ratio": 0.153,
+      "category": "AI/ML",
+      "url": "https://github.com/nexu-io/opengame"
+    },
+    {
+      "name": "Reukix/Reloc",
+      "description": "iOS accessory-level location simulator(iAP2 / MFi-v3 / NMEA)",
+      "language": "Swift",
+      "stars": 3959,
+      "forks": 1008,
+      "engagement_ratio": 0.255,
+      "category": "Mobile",
+      "url": "https://github.com/Reukix/Reloc"
+    },
+    {
+      "name": "fxceless/victory-fork",
+      "description": "Work-in-progress fork of VIctory: getting an Xbox Series title to render and run on a Windows PC. No game files.",
+      "language": "Rust",
+      "stars": 3398,
+      "forks": 1014,
+      "engagement_ratio": 0.298,
+      "category": "Other",
+      "url": "https://github.com/fxceless/victory-fork"
+    },
+    {
+      "name": "gary23w/f-ck_data_brokers",
+      "description": "f*ck_data_brokers.py is a free, open-source Python script that sends opt-out and deletion requests to data brokers on yo",
+      "language": "Python",
+      "stars": 3110,
+      "forks": 315,
+      "engagement_ratio": 0.101,
+      "category": "Data Engineering",
+      "url": "https://github.com/gary23w/f-ck_data_brokers"
+    },
+    {
+      "name": "Leaf82770/windows-mica-backdrop-customizer",
+      "description": "Free Windows 11 desktop app to customize Mica, Acrylic, and system backdrop effects for Win32 applications.",
+      "language": "C#",
+      "stars": 1972,
+      "forks": 1,
+      "engagement_ratio": 0.001,
+      "category": "AI/ML",
+      "url": "https://github.com/Leaf82770/windows-mica-backdrop-customizer"
+    },
+    {
+      "name": "quartzdev666/windows-pdf-editor",
+      "description": "Free open-source Windows PDF editor to merge, split, rotate, crop, reorder and organize PDF pages with a visual interfac",
+      "language": "Python",
+      "stars": 1935,
+      "forks": 1,
+      "engagement_ratio": 0.001,
+      "category": "Other",
+      "url": "https://github.com/quartzdev666/windows-pdf-editor"
+    },
+    {
+      "name": "hollow-445/windows-keyboard-manager",
+      "description": "Free open-source keyboard remapping software for Windows with custom layouts, programmable keys, layers and tap-hold act",
+      "language": "Haskell",
+      "stars": 1829,
+      "forks": 1,
+      "engagement_ratio": 0.001,
+      "category": "Other",
+      "url": "https://github.com/hollow-445/windows-keyboard-manager"
+    },
+    {
+      "name": "Quill400/windows-image-viewer",
+      "description": "Fast, free Windows image viewer with photo browsing, editing, folder management, and optional video playback.",
+      "language": "C++",
+      "stars": 1809,
+      "forks": 1,
+      "engagement_ratio": 0.001,
+      "category": "Web Development",
+      "url": "https://github.com/Quill400/windows-image-viewer"
+    }
+  ],
+  "categories": [
+    {
+      "category": "Other",
+      "count": 58,
+      "percentage": 58.0
+    },
+    {
+      "category": "AI/ML",
+      "count": 29,
+      "percentage": 29.0
+    },
+    {
+      "category": "Web Development",
+      "count": 6,
+      "percentage": 6.0
+    },
+    {
+      "category": "Mobile",
+      "count": 3,
+      "percentage": 3.0
+    },
+    {
+      "category": "Data Engineering",
+      "count": 3,
+      "percentage": 3.0
+    },
+    {
+      "category": "Security",
+      "count": 1,
+      "percentage": 1.0
+    }
+  ],
+  "hackernews": {
+    "total_stories": 50,
+    "avg_score": 207.9,
+    "avg_comments": 94.8,
+    "max_score": 938,
+    "top_5_stories": [
+      {
+        "title": "Why I can't sell you a €1 email inbox",
+        "url": "https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/",
+        "score": 938,
+        "comments": 457,
+        "author": "amaccuish"
+      },
+      {
+        "title": "Banned from Google?",
+        "url": "https://bannedfromgoogle.com/",
+        "score": 874,
+        "comments": 381,
+        "author": "ondas"
+      },
+      {
+        "title": "People report Claude sabotages any ML-related projects/tasks",
+        "url": "https://www.reddit.com/r/ClaudeCode/comments/1y73h5x/claude_isnt_just_refusing_ml_work_anymore_people/",
+        "score": 820,
+        "comments": 261,
+        "author": "nvmdbljstm"
+      },
+      {
+        "title": "Anthropic has made a major breakthrough in theoretical cryptanalysis",
+        "url": "https://twitter.com/AndrewCurran_/status/2127127873802911864",
+        "score": 600,
+        "comments": 524,
+        "author": "bifftastic"
+      },
+      {
+        "title": "If you want failover to work well, use it often",
+        "url": "https://bencane.com/posts/2026-11-25-failover-often/",
+        "score": 510,
+        "comments": 134,
+        "author": "madflojo"
+      }
+    ]
+  },
+  "week_over_week": [],
+  "summary": {
+    "dominant_language": "Python",
+    "dominant_category": "Other",
+    "total_repos": 100,
+    "total_stars": 99264,
+    "avg_stars": 992.6
+  }
+}
