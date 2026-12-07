@@ -1,0 +1,292 @@
+{
+  "metadata": {
+    "analysis_date": "2026-12-07",
+    "github_source": "/home/runner/work/industry-intel-generator/industry-intel-generator/data/raw/github_2026-12-07.json",
+    "hackernews_source": "/home/runner/work/industry-intel-generator/industry-intel-generator/data/raw/hackernews_2026-12-07.json",
+    "total_repos_analyzed": 100,
+    "total_stories_analyzed": 49
+  },
+  "languages": [
+    {
+      "language": "Unknown",
+      "count": 27,
+      "percentage": 27.0,
+      "total_stars": 8095
+    },
+    {
+      "language": "Python",
+      "count": 18,
+      "percentage": 18.0,
+      "total_stars": 9123
+    },
+    {
+      "language": "Rust",
+      "count": 13,
+      "percentage": 13.0,
+      "total_stars": 20069
+    },
+    {
+      "language": "JavaScript",
+      "count": 10,
+      "percentage": 10.0,
+      "total_stars": 5828
+    },
+    {
+      "language": "TypeScript",
+      "count": 9,
+      "percentage": 9.0,
+      "total_stars": 3200
+    },
+    {
+      "language": "C++",
+      "count": 7,
+      "percentage": 7.0,
+      "total_stars": 7381
+    },
+    {
+      "language": "Swift",
+      "count": 6,
+      "percentage": 6.0,
+      "total_stars": 2038
+    },
+    {
+      "language": "HTML",
+      "count": 2,
+      "percentage": 2.0,
+      "total_stars": 1867
+    },
+    {
+      "language": "HLSL",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 8594
+    },
+    {
+      "language": "Lean",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 1226
+    },
+    {
+      "language": "PowerShell",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 853
+    },
+    {
+      "language": "Jupyter Notebook",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 544
+    },
+    {
+      "language": "Objective-C",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 436
+    },
+    {
+      "language": "Typst",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 366
+    },
+    {
+      "language": "Kotlin",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 316
+    },
+    {
+      "language": "COBOL",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 229
+    }
+  ],
+  "top_repositories": [
+    {
+      "name": "wrong-nebula/sculta",
+      "description": "A 1.2 MB pure-Rust rewrite of headless Blender built for AI agents — 3D B-rep modeling engine, CLI, and MCP server",
+      "language": "Rust",
+      "stars": 12472,
+      "forks": 998,
+      "engagement_ratio": 0.08,
+      "category": "AI/ML",
+      "url": "https://github.com/wrong-nebula/sculta"
+    },
+    {
+      "name": "larpcity/larp",
+      "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game fi",
+      "language": "HLSL",
+      "stars": 8594,
+      "forks": 1509,
+      "engagement_ratio": 0.176,
+      "category": "Other",
+      "url": "https://github.com/larpcity/larp"
+    },
+    {
+      "name": "mxhm11cr/WSM",
+      "description": "Run macOS applications on your Windows desktop, with a background runtime and integrated app windows.",
+      "language": "C++",
+      "stars": 4926,
+      "forks": 321,
+      "engagement_ratio": 0.065,
+      "category": "Other",
+      "url": "https://github.com/mxhm11cr/WSM"
+    },
+    {
+      "name": "openai/mcpfs",
+      "description": "MCP Filesystem Tools",
+      "language": "Rust",
+      "stars": 2903,
+      "forks": 159,
+      "engagement_ratio": 0.055,
+      "category": "AI/ML",
+      "url": "https://github.com/openai/mcpfs"
+    },
+    {
+      "name": "HKUDS/Game-Anything",
+      "description": "Game-Anything: Play Games. Learn Anything",
+      "language": "JavaScript",
+      "stars": 2073,
+      "forks": 200,
+      "engagement_ratio": 0.096,
+      "category": "AI/ML",
+      "url": "https://github.com/HKUDS/Game-Anything"
+    },
+    {
+      "name": "luka0x12/Lyra",
+      "description": "A 326M-parameter decoder-only Transformer trained from scratch on 6.4B tokens using a single RTX 3060 Ti. Includes the f",
+      "language": "Python",
+      "stars": 1797,
+      "forks": 210,
+      "engagement_ratio": 0.117,
+      "category": "AI/ML",
+      "url": "https://github.com/luka0x12/Lyra"
+    },
+    {
+      "name": "okimesem1983/blender-ai-mcp-addon",
+      "description": "AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude",
+      "language": "Unknown",
+      "stars": 1584,
+      "forks": 5,
+      "engagement_ratio": 0.003,
+      "category": "AI/ML",
+      "url": "https://github.com/okimesem1983/blender-ai-mcp-addon"
+    },
+    {
+      "name": "xikhar/pixelcore",
+      "description": "An Agent Skill for making pixel art games and animations",
+      "language": "JavaScript",
+      "stars": 1387,
+      "forks": 126,
+      "engagement_ratio": 0.091,
+      "category": "Other",
+      "url": "https://github.com/xikhar/pixelcore"
+    },
+    {
+      "name": "paipiange/uncensored-nsfw-ai-zh",
+      "description": "无审查 NSFW AI 图像与视频工具导航（简体中文汉化版，含 54 款工具与 8 款精选模型教程，18+）",
+      "language": "HTML",
+      "stars": 1349,
+      "forks": 274,
+      "engagement_ratio": 0.203,
+      "category": "AI/ML",
+      "url": "https://github.com/paipiange/uncensored-nsfw-ai-zh"
+    },
+    {
+      "name": "seeARMS/keystone",
+      "description": "A free, open-source virtual AI Key and AI Port for UniFi Protect: plain-English search, event descriptions and third-par",
+      "language": "Python",
+      "stars": 1286,
+      "forks": 143,
+      "engagement_ratio": 0.111,
+      "category": "AI/ML",
+      "url": "https://github.com/seeARMS/keystone"
+    }
+  ],
+  "categories": [
+    {
+      "category": "AI/ML",
+      "count": 43,
+      "percentage": 43.0
+    },
+    {
+      "category": "Other",
+      "count": 42,
+      "percentage": 42.0
+    },
+    {
+      "category": "Mobile",
+      "count": 4,
+      "percentage": 4.0
+    },
+    {
+      "category": "Web Development",
+      "count": 4,
+      "percentage": 4.0
+    },
+    {
+      "category": "Security",
+      "count": 4,
+      "percentage": 4.0
+    },
+    {
+      "category": "Data Engineering",
+      "count": 3,
+      "percentage": 3.0
+    }
+  ],
+  "hackernews": {
+    "total_stories": 49,
+    "avg_score": 191.4,
+    "avg_comments": 85.9,
+    "max_score": 962,
+    "top_5_stories": [
+      {
+        "title": "Making open-source models reliable research assistants for mathematicians",
+        "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+        "score": 962,
+        "comments": 337,
+        "author": "iamjs"
+      },
+      {
+        "title": "The bitter lesson for agent memory",
+        "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+        "score": 677,
+        "comments": 202,
+        "author": "tosh"
+      },
+      {
+        "title": "Pelican Ride – a 3D ASCII pelican on a bicycle, rendered in a single <pre>",
+        "url": "https://chetaslua.github.io/pelican-ride/",
+        "score": 664,
+        "comments": 147,
+        "author": "FiderHi"
+      },
+      {
+        "title": "Electronic hardware design rules",
+        "url": "https://predictabledesigns.com/hardware-design-rules-never-break/",
+        "score": 494,
+        "comments": 145,
+        "author": "teleforce"
+      },
+      {
+        "title": "Materia-UI: A Final Fantasy VII UI component library",
+        "url": "https://www.materia-ui.com/",
+        "score": 477,
+        "comments": 97,
+        "author": "harmoni-pet"
+      }
+    ]
+  },
+  "week_over_week": [],
+  "summary": {
+    "dominant_language": "Unknown",
+    "dominant_category": "AI/ML",
+    "total_repos": 100,
+    "total_stars": 70165,
+    "avg_stars": 701.6
+  }
+}
