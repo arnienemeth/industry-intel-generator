@@ -1,0 +1,304 @@
+{
+  "metadata": {
+    "analysis_date": "2026-12-14",
+    "github_source": "/home/runner/work/industry-intel-generator/industry-intel-generator/data/raw/github_2026-12-14.json",
+    "hackernews_source": "/home/runner/work/industry-intel-generator/industry-intel-generator/data/raw/hackernews_2026-12-14.json",
+    "total_repos_analyzed": 100,
+    "total_stories_analyzed": 50
+  },
+  "languages": [
+    {
+      "language": "Python",
+      "count": 31,
+      "percentage": 31.0,
+      "total_stars": 37983
+    },
+    {
+      "language": "Unknown",
+      "count": 21,
+      "percentage": 21.0,
+      "total_stars": 13429
+    },
+    {
+      "language": "TypeScript",
+      "count": 9,
+      "percentage": 9.0,
+      "total_stars": 8304
+    },
+    {
+      "language": "JavaScript",
+      "count": 8,
+      "percentage": 8.0,
+      "total_stars": 3726
+    },
+    {
+      "language": "Rust",
+      "count": 7,
+      "percentage": 7.0,
+      "total_stars": 3738
+    },
+    {
+      "language": "C++",
+      "count": 5,
+      "percentage": 5.0,
+      "total_stars": 15671
+    },
+    {
+      "language": "Swift",
+      "count": 3,
+      "percentage": 3.0,
+      "total_stars": 1670
+    },
+    {
+      "language": "Kotlin",
+      "count": 2,
+      "percentage": 2.0,
+      "total_stars": 1132
+    },
+    {
+      "language": "Go",
+      "count": 2,
+      "percentage": 2.0,
+      "total_stars": 723
+    },
+    {
+      "language": "HLSL",
+      "count": 2,
+      "percentage": 2.0,
+      "total_stars": 590
+    },
+    {
+      "language": "C#",
+      "count": 2,
+      "percentage": 2.0,
+      "total_stars": 616
+    },
+    {
+      "language": "Lean",
+      "count": 2,
+      "percentage": 2.0,
+      "total_stars": 517
+    },
+    {
+      "language": "Jupyter Notebook",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 1629
+    },
+    {
+      "language": "Objective-C",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 675
+    },
+    {
+      "language": "HTML",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 525
+    },
+    {
+      "language": "Elixir",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 270
+    },
+    {
+      "language": "Java",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 254
+    },
+    {
+      "language": "Cuda",
+      "count": 1,
+      "percentage": 1.0,
+      "total_stars": 239
+    }
+  ],
+  "top_repositories": [
+    {
+      "name": "tiann/iDroid",
+      "description": "Open an app. You're in iOS.",
+      "language": "C++",
+      "stars": 12965,
+      "forks": 1419,
+      "engagement_ratio": 0.109,
+      "category": "Mobile",
+      "url": "https://github.com/tiann/iDroid"
+    },
+    {
+      "name": "51bodila/all-uncensored-ai",
+      "description": "Your own uncensored AI on your computer or phone. One command checks your device, picks the best ranked model, installs ",
+      "language": "Python",
+      "stars": 6635,
+      "forks": 678,
+      "engagement_ratio": 0.102,
+      "category": "AI/ML",
+      "url": "https://github.com/51bodila/all-uncensored-ai"
+    },
+    {
+      "name": "RitOnchain/awesome-claude-trading",
+      "description": "Curated list of awesome Claude trading resources.",
+      "language": "Python",
+      "stars": 4584,
+      "forks": 679,
+      "engagement_ratio": 0.148,
+      "category": "AI/ML",
+      "url": "https://github.com/RitOnchain/awesome-claude-trading"
+    },
+    {
+      "name": "51bodila/quant-trading-math",
+      "description": "The math behind quant trading bots: 10 levels, 50 formulas, 148 tested Python functions for any trading system. Intervie",
+      "language": "Python",
+      "stars": 3886,
+      "forks": 863,
+      "engagement_ratio": 0.222,
+      "category": "Other",
+      "url": "https://github.com/51bodila/quant-trading-math"
+    },
+    {
+      "name": "anshpay/simbox",
+      "description": "Run Apple's ecosystem at near-native speed on Linux, zero-VM iOS/iPadOS/watchOS/tvOS 27.2 simulators, Mac-free SwiftUI/X",
+      "language": "Python",
+      "stars": 3343,
+      "forks": 307,
+      "engagement_ratio": 0.092,
+      "category": "Mobile",
+      "url": "https://github.com/anshpay/simbox"
+    },
+    {
+      "name": "Misakago/langcore-live2d-studio",
+      "description": "LangCore Live2D Studio · 语核酱公益站 · 开源 WebGL2 动画与本地面捕工作台",
+      "language": "TypeScript",
+      "stars": 3305,
+      "forks": 378,
+      "engagement_ratio": 0.114,
+      "category": "Web Development",
+      "url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "name": "QwenLM/Qwen-SVG",
+      "description": "",
+      "language": "Unknown",
+      "stars": 3254,
+      "forks": 137,
+      "engagement_ratio": 0.042,
+      "category": "Other",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "name": "RitOnchain/awesome-free-ai-apis",
+      "description": "Curated factory of every free AI API : 89 verified providers, 458 free models & upto 200,000 free requests a month.",
+      "language": "Python",
+      "stars": 2848,
+      "forks": 343,
+      "engagement_ratio": 0.12,
+      "category": "AI/ML",
+      "url": "https://github.com/RitOnchain/awesome-free-ai-apis"
+    },
+    {
+      "name": "ACE-Music/ACE-Music-V1-Flash",
+      "description": "ACE Music V1 Flash: text to whole songs on your own computer, streamed faster than they play. A looped 2B language model",
+      "language": "Python",
+      "stars": 2412,
+      "forks": 197,
+      "engagement_ratio": 0.082,
+      "category": "AI/ML",
+      "url": "https://github.com/ACE-Music/ACE-Music-V1-Flash"
+    },
+    {
+      "name": "anomalyco/blood",
+      "description": "A safe systems programming language with zero unsafe, typed effects, value semantics, and a self-hosting compiler.",
+      "language": "Unknown",
+      "stars": 1850,
+      "forks": 25,
+      "engagement_ratio": 0.014,
+      "category": "AI/ML",
+      "url": "https://github.com/anomalyco/blood"
+    }
+  ],
+  "categories": [
+    {
+      "category": "AI/ML",
+      "count": 41,
+      "percentage": 41.0
+    },
+    {
+      "category": "Other",
+      "count": 36,
+      "percentage": 36.0
+    },
+    {
+      "category": "Web Development",
+      "count": 13,
+      "percentage": 13.0
+    },
+    {
+      "category": "Mobile",
+      "count": 6,
+      "percentage": 6.0
+    },
+    {
+      "category": "Security",
+      "count": 2,
+      "percentage": 2.0
+    },
+    {
+      "category": "Data Engineering",
+      "count": 2,
+      "percentage": 2.0
+    }
+  ],
+  "hackernews": {
+    "total_stories": 50,
+    "avg_score": 213.9,
+    "avg_comments": 95.1,
+    "max_score": 1795,
+    "top_5_stories": [
+      {
+        "title": "DeepSeek-v4.1-Flash-1214",
+        "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+        "score": 1795,
+        "comments": 776,
+        "author": "dares2573"
+      },
+      {
+        "title": "GitHub Sponsors is still not paying thousands of dollars to open source devs",
+        "url": "https://tadhglewis.dev/github-sponsors-not-paid/",
+        "score": 1640,
+        "comments": 258,
+        "author": "tadhglewis"
+      },
+      {
+        "title": "Skydive",
+        "url": "https://openai.com/index/meet-skydive/",
+        "score": 910,
+        "comments": 858,
+        "author": "amima"
+      },
+      {
+        "title": "Permission received from Arm to keep running this site",
+        "url": "https://arm.jonpalmisc.com/?date=20261214",
+        "score": 641,
+        "comments": 77,
+        "author": "tech234a"
+      },
+      {
+        "title": "HashiCorp HCP Terraform is still down after the weekend",
+        "url": "https://status.hashicorp.com",
+        "score": 523,
+        "comments": 323,
+        "author": "Atreiden"
+      }
+    ]
+  },
+  "week_over_week": [],
+  "summary": {
+    "dominant_language": "Python",
+    "dominant_category": "AI/ML",
+    "total_repos": 100,
+    "total_stars": 91691,
+    "avg_stars": 916.9
+  }
+}
